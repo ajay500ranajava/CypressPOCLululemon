@@ -19,7 +19,8 @@ describe("Login Suits",()=>{
                 cy.wrap($ele).click()
             }
          })
-         //new comment added for employee
+        //ajay
+        //ranaS
          cy.url().should("include","/empNumber")
          cy.get("button[class='oxd-button oxd-button--medium oxd-button--text']").should("have.text"," Add ").click()
          cy.get("div[class='oxd-file-button']").should("contain","Browse").click()
